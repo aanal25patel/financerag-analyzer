@@ -1,0 +1,6 @@
+datasets
+pandas
+requests
+tqdm
+pymupdf 
+ipykernel
